@@ -4,6 +4,8 @@ Zippto, a 10-minute grocery app, launched delivery from midnight to 4 AM in 4 ci
 
 **Live dashboard:** https://zippto-night-owl-panademic.streamlit.app
 
+**Report:** [report.pdf](report.pdf) (the CFO memo is on page 8)
+
 ## Main findings
 
 - **Night orders lose money.** Each one loses ₹21.52 after store cost, while a day order makes ₹97.17.
@@ -16,6 +18,7 @@ Zippto, a 10-minute grocery app, launched delivery from midnight to 4 AM in 4 ci
 | --- | --- |
 | `01_cleaning.ipynb` | Cleans the raw orders: 340,249 rows become 316,981 delivered orders |
 | `02_analysis.ipynb` | Margin, the 12 business questions with SQL, the experiment, and two bonus analyses |
+| `report.pdf` | The full report: M1 to M7 and the bonus analyses |
 | `app.py` | Streamlit dashboard with filters and drill-down |
 | `data/` | The raw dataset and its questions |
 | `data_clean/` | The cleaned orders, made by the first notebook |
